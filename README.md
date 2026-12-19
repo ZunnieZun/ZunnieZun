@@ -1,11 +1,9 @@
 ##
 
-hi. hello. hey.
+hey hello hi
 
-safe server: library
+if i ignore your messages, it can be that im offtab or offtab.
 
-other servers: main map / island map
+save server #1 × library, occasionally main map.
 
-im blue
-
-bye. goodbye. im off chump–
+bye goodbye have a great day/night
