@@ -1,9 +1,11 @@
 ##
 
-hey hello hi
+ʜᴇʏ ʜᴇʟʟᴏ ʜɪ  ɪꜰ ɪ ɪɢɴᴏʀᴇ ʏᴏᴜʀ ᴍᴇꜱꜱᴀɢᴇꜱ, ɪᴛ ᴄᴀɴ ʙᴇ ᴛʜᴀᴛ ɪᴍ ʙᴜꜱʏ ᴏʀ ᴏꜰꜰᴛᴀʙ.
 
-if i ignore your messages, it can be that im busy or offtab.
+ꜱᴀᴠᴇ ꜱᴇʀᴠᴇʀ #1 × ʟɪʙʀᴀʀʏ, ᴏᴄᴄᴀꜱɪᴏɴᴀʟʟʏ ᴍᴀɪɴ ᴍᴀᴘ.
 
-save server #1 × library, occasionally main map.
+ꜱᴀᴠᴇ ꜱᴇʀᴠᴇʀ #2 × ᴍᴀɪɴ ᴍᴀᴘ.
 
-bye goodbye have a great day/night
+ɪɴᴅᴏɴᴇꜱɪᴀɴ ꜱᴇʀᴠᴇʀ × ᴍᴀɪɴ ᴍᴀᴘ.
+
+ʙʏᴇ ɢᴏᴏᴅʙʏᴇ ʜᴀᴠᴇ ᴀ ɢʀᴇᴀᴛ ᴅᴀʏ/ɴɪɢʜᴛ
